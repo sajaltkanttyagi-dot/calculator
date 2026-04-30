@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="box">
+    <h2>Calculator</h2>
+
+    <form method="POST">
+        <input type="number" name="num1" required placeholder="First number">
+        <input type="number" name="num2" required placeholder="Second number">
+
+        <select name="operation">
+            <option value="add">Add</option>
+            <option value="sub">Subtract</option>
+            <option value="mul">Multiply</option>
+            <option value="div">Divide</option>
+        </select>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    <h3>Result: {{ result }}</h3>
+</div>
+
+</body>
+</html>
